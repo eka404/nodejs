@@ -1,0 +1,20 @@
+{
+  "name": "chaiaurcode",
+  "version": "1.0.0",
+  "description": "a bsic app to deploy",
+  "keywords": [
+    "node",
+    "chai"
+  ],
+  "license": "ISC",
+  "author": "Ekakshar Shreyas",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node first.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
